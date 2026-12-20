@@ -1,0 +1,71 @@
+# Day 1 – Virtualization Setup
+
+## Project Overview
+
+The objective of Day 1 was to prepare the computer for virtualization and establish the environment for running virtual machines using Oracle VirtualBox.
+
+## Tools and Technologies
+
+| Tool | Version / Configuration |
+|---|---|
+| Oracle VirtualBox | 7.2.24 |
+| Host Operating System | Windows 11 |
+| Hypervisor Type | Type 2 Hypervisor |
+| Hardware Virtualization | Enabled |
+
+## Tasks Performed
+
+### 1. Installed Oracle VirtualBox
+
+- Installed Oracle VirtualBox 7.2.24.
+- Opened VirtualBox Manager.
+- Reviewed the virtual machine management interface.
+- Explored the virtual machine settings.
+
+### 2. Verified Hardware Virtualization
+
+Checked hardware virtualization through Windows Task Manager.
+
+**Steps:**
+1. Opened Task Manager.
+2. Navigated to Performance.
+3. Selected CPU.
+4. Verified Virtualization status.
+
+**Result:** Hardware virtualization was enabled.
+
+### 3. Explored Virtual Machine Configuration
+
+Reviewed the following VM configuration options:
+
+- Virtual machine name and operating system.
+- Memory allocation.
+- Processor allocation.
+- Virtual hard disk.
+- Boot order.
+- Network adapter configuration.
+
+### 4. Learned Basic Virtualization Concepts
+
+Studied the following concepts:
+
+- Virtualization
+- Hypervisors
+- Host operating systems
+- Guest operating systems
+- Virtual machines
+- Virtual hardware allocation
+
+## Learning Outcomes
+
+- Understood the purpose of virtualization.
+- Learned how Type 2 hypervisors operate.
+- Installed and explored Oracle VirtualBox.
+- Verified hardware virtualization support.
+- Learned the basic process of creating virtual machines.
+
+## Project Status
+
+**Completed**
+
+Prepared the virtualization environment for Windows Server deployment.
