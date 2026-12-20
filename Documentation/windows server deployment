@@ -1,0 +1,78 @@
+# Day 2 – Windows Server Deployment
+
+## Project Overview
+
+The objective of Day 2 was to deploy Windows Server 2022 inside Oracle VirtualBox and establish a working Windows Server virtual machine.
+
+## Tools and Technologies
+
+| Tool | Configuration |
+|---|---|
+| Hypervisor | Oracle VirtualBox 7.2.24 |
+| Operating System | Windows Server 2022 |
+| Edition | Standard Evaluation |
+| Installation Type | Desktop Experience |
+| ISO Image | SERVER_EVAL_x64FRE_en-us.iso |
+
+## Virtual Machine Configuration
+
+| Component | Allocation |
+|---|---|
+| VM Name | WS1 |
+| Memory | 4096 MB |
+| Processors | 2 CPUs |
+| Virtual Disk | Configured during VM creation |
+
+## Tasks Performed
+
+### 1. Downloaded Windows Server 2022
+
+- Downloaded the Windows Server 2022 Evaluation ISO from Microsoft.
+- Selected the 64-bit ISO installation media.
+- Verified that VirtualBox recognized the ISO.
+
+### 2. Created a Virtual Machine
+
+Created a new virtual machine using Oracle VirtualBox.
+
+Configuration included:
+- VM name: WS1
+- Operating system: Windows Server 2022 (64-bit)
+- Memory: 4096 MB
+- Processors: 2 CPUs
+- Unattended installation: Skipped
+
+### 3. Troubleshot Windows Installation
+
+Initially encountered the following installation error:
+
+"Windows cannot find the Microsoft Software License Terms."
+
+Investigated the virtual machine configuration and continued with the installation.
+
+### 4. Installed Windows Server 2022
+
+- Booted the VM using the Windows Server 2022 ISO.
+- Selected Windows Server 2022 Standard Evaluation (Desktop Experience).
+- Completed the Windows installation.
+- Successfully reached the Windows Server desktop.
+- Opened Server Manager.
+
+### 5. Verified Successful Installation
+
+Confirmed that Windows Server 2022 booted successfully and Server Manager was accessible.
+
+## Learning Outcomes
+
+- Learned how to deploy Windows Server using an ISO image.
+- Practiced virtual machine hardware allocation.
+- Learned how to configure installation media.
+- Experienced troubleshooting a Windows installation error.
+- Successfully installed Windows Server 2022 Standard Evaluation.
+- Became familiar with Server Manager.
+
+## Project Status
+
+**Completed**
+
+Successfully deployed Windows Server 2022 inside Oracle VirtualBox.
