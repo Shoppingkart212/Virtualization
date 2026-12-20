@@ -1,0 +1,146 @@
+# Day 3 – Windows Server Configuration and Networking
+
+## Project Overview
+
+The objective of Day 3 was to configure Windows Server 2022 after installation, establish virtual network connectivity, assign a static IP address, and prepare the server for future infrastructure projects.
+
+## Server Information
+
+| Component | Configuration |
+|---|---|
+| Computer Name | DC01 |
+| Operating System | Windows Server 2022 Standard Evaluation |
+| Virtualization | Oracle VirtualBox 7.2.24 |
+| RAM | 4096 MB |
+| CPU | 2 Cores |
+| Time Zone | Singapore Standard Time (UTC+08:00) |
+
+## Tasks Performed
+
+### 1. Configured Server Hostname
+
+- Verified the Windows Server computer name.
+- Confirmed the hostname was configured as DC01.
+- Prepared the server identity for future domain controller deployment.
+
+### 2. Configured VirtualBox Network Adapters
+
+Configured two network adapters to separate internet access from the internal lab network.
+
+**Adapter 1 – NAT**
+
+| Setting | Value |
+|---|---|
+| Network Mode | NAT |
+| IPv4 Address | 10.0.2.15 |
+| Subnet Mask | 255.255.255.0 |
+| DHCP | Enabled |
+| Default Gateway | 10.0.2.2 |
+
+Purpose: Provides internet connectivity to the virtual machine.
+
+**Adapter 2 – Host-only**
+
+| Setting | Value |
+|---|---|
+| Network Mode | Host-only Adapter |
+| Adapter Name | VirtualBox Host-Only Ethernet Adapter |
+| IPv4 Address | 192.168.56.10 |
+| Subnet Mask | 255.255.255.0 |
+| DHCP | Disabled |
+| Default Gateway | Not configured |
+
+Purpose: Provides communication between the host computer and other virtual machines.
+
+### 3. Configured Static IPv4 Address
+
+Assigned a permanent IP address to the Host-only network adapter.
+
+Configuration:
+
+- IP Address: 192.168.56.10
+- Subnet Mask: 255.255.255.0
+- DHCP: Disabled
+- Default Gateway: Blank
+
+Used the Windows Network Connections interface to configure IPv4 settings.
+
+### 4. Configured System Time Zone
+
+Configured the Windows Server time zone using the Windows command line.
+
+Command used:
+
+```cmd
+tzutil /s "Singapore Standard Time"
+```
+
+Verified the configuration:
+
+```cmd
+tzutil /g
+```
+
+Result:
+
+```text
+Singapore Standard Time
+```
+
+### 5. Performed Windows Updates
+
+- Opened Windows Update.
+- Checked for available updates.
+- Downloaded and installed available updates.
+- Completed the update process.
+
+### 6. Performed Network Connectivity Tests
+
+Used Windows Command Prompt to verify network connectivity.
+
+Commands executed:
+
+```cmd
+ipconfig /all
+ping 10.0.2.2
+ping 1.1.1.1
+nslookup google.com
+ping 192.168.56.1
+```
+
+Results:
+
+| Test | Purpose | Result |
+|---|---|---|
+| ipconfig /all | Inspect network configuration | Successful |
+| ping 10.0.2.2 | Test NAT gateway | Successful |
+| ping 1.1.1.1 | Test internet connectivity | Successful |
+| nslookup google.com | Test DNS resolution | Successful |
+| ping 192.168.56.1 | Test host-only connectivity | Successful |
+
+## Learning Outcomes
+
+- Learned how to configure multiple virtual network adapters.
+- Understood the differences between NAT and Host-only networking.
+- Practiced static IPv4 address configuration.
+- Learned to inspect network settings using ipconfig.
+- Practiced network troubleshooting using ping and nslookup.
+- Configured Windows Server time zone.
+- Performed Windows Server updates.
+- Prepared a Windows Server environment for future infrastructure services.
+
+## Project Status
+
+**Completed**
+
+Successfully configured Windows Server 2022 with NAT and Host-only networking, a static IPv4 address, system time zone, and verified network connectivity.
+
+## Next Steps
+
+Future projects will cover:
+
+- Windows Client virtual machine deployment.
+- Active Directory Domain Services.
+- DNS and DHCP configuration.
+- Group Policy Management.
+- Windows Server security and backup.
